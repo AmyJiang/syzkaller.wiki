@@ -58,9 +58,9 @@ The tool [`syz-triagediff`](tools/syz-triagediff/triagediff.go) could be used to
 
 Sample command (recommended):
 ```
-    ./bin/syz-triagediff -executor=./syz-executor  -collide=0 -threaded=0 -cover=0 \
-    -procs=2  -testdirs="/testfs1:/testfs2" -verbose=0 \
-    diff.dir
+./bin/syz-triagediff -executor=./syz-executor  -collide=0 -threaded=0 -cover=0 \
+-procs=2  -testdirs="/testfs1:/testfs2" -verbose=0 \
+diff.dir
 ```
 
 
